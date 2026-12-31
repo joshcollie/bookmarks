@@ -33,130 +33,139 @@
 * Twentyfive http://betwentyfive.com/
 * Typotheque https://www.typotheque.com/
 
+# Tags
+
+Tagged with trailing hashtags so they can be filtered/searched (e.g. `grep '#serif' typography.md`). Tags are best-effort classifications.
+
+* `#serif` / `#sans` / `#slab` / `#script` / `#blackletter` / `#mono` — broad classification
+* `#geometric` / `#grotesque` / `#humanist` / `#oldstyle` / `#didone` / `#transitional` — sub-classification
+* `#text` / `#display` — intended use
+* `#techno` / `#variable` / `#mono-ish` — other
+
 # Typefaces
-* Akkurat https://lineto.com/
-* Alena http://www.abclitera.ch/alena/
-* Alpha Headline https://lineto.com/
-* Anisette family https://typofonderie.com/fonts/anisette-family/
-* Area BL http://www.binnenland.ch/font/show/Areal-BL/medium/72/t/Z3Jvdw
-* Arno https://www.myfonts.com/fonts/adobe/arno/
-* Appeltje https://lucas-nolte.de/en/appeltje/
-* Approach https://emtype.net/fonts/approach
-* Ashbury http://www.myfonts.com/fonts/hoftype/ashbury/
-* Atelier http://mediumextrabold.com/
-* Audree https://www.typotheque.com/fonts/audree
-* Averta https://www.myfonts.com/pack/594229
-* Bara Display https://www.typotheque.com/fonts/bara_display
-* Barbour http://www.regularbolditalic.com/fonts/barbour
-* Basier http://atipofoundry.com/fonts/basier
-* Beausite https://www.fatype.com/typefaces/beausite
-* Blender http://www.binnenland.ch/font/show/Blender/medium/72/t/Z3Jvdw
-* Bobo https://www.indiantypefoundry.com/fonts/bobo
-* Buenosaires https://luzi-type.ch/buenosaires.html
-* Cadiz https://luzi-type.ch/cadiz.html
-* Camphor https://www.fontshop.com/families/camphor
-* Centra https://sharptype.co/typefaces/centra/centra-no1/
-* Caravel https://www.indiantypefoundry.com/fonts/caravel
-* Cerebri Sans https://hanken.co/product/cerebri/
-* Circular https://lineto.com/
-* Copy http://www.fontseek.info/tags/fonts
-* Dada Grotesk http://www.optimo.ch/typefaces_Dada-Grotesk.html
-* Didot Elder http://www.optimo.ch/typefaces_Didot-Elder.html
-* Duplex http://mediumextrabold.com/
-* Edie http://mediumextrabold.com/
-* Euclip https://www.swisstypefaces.com/fonts/euclid/
-* Executive http://www.optimo.ch/typefaces_Executive.html
-* Everett http://weltkern.com/shop/detail-typeface/everett
-* Favorit http://www.abcdinamo.com/specimen/with?font=favorit
-* Flatex http://www.degarism.com/Flatex
-* Fold https://www.colophon-foundry.org/typefaces/fold-grotesque
-* Francis Gradient https://www.typotheque.com/fonts/francis_gradient
-* Galleri http://mediumextrabold.com/
-* Geist Mono https://github.com/vercel/geist-font
-* Genath http://www.optimo.ch/typefaces_Genath.html
-* Geneo family https://typofonderie.com/fonts/geneo-family/
-* Gerstner Programm https://forgotten-shapes.com/gerstner-programm
-* GT America https://www.grillitype.com/typefaces/gt-america
-* GT Cinetype https://www.grillitype.com/typefaces/gt-cinetype
-* GT Haptik https://www.grillitype.com/typeface/gt-haptik
-* GT Pressura https://www.grillitype.com/typefaces/gt-pressura
-* GT Sectra https://www.grillitype.com/typefaces/gt-sectra
-* GT Walsheim https://www.grillitype.com/typefaces/gt-walsheim
-* Guillon https://feedtype.ca/en/typefaces/guillon/
-* Haffer Collection https://displaay.net/typeface/haffer-collection/
-* Helvetius http://www.205.tf/
-* Hellix https://displaay.net/typeface/hellix/
-* HK Grotesk https://fontlibrary.org/en/font/hk-grotesk
-* Humanist 777 https://www.myfonts.com/fonts/bitstream/humanist-777/
-* Inkwell http://mediumextrabold.com/
-* Infra https://www.fontshop.com/families/ff-infra
-* Input https://input.fontbureau.com/
-* Jagger https://f37foundry.com/fonts/f37-jagger
-* Kaffi https://ecal-typefaces.ch/
-* Karelia https://monokrom.no/fonts/karelia
-* Kern https://typefaces.pizza/shop/fonts/kern
-* Koper https://luzi-type.ch/koper.html
-* Lausanne https://nizarkazan.myshopify.com/products/pre-release-lausanne-family
-* Le Monde Journal https://typofonderie.com/fonts/le-monde-journal-family/
-* Le Monde Livre https://typofonderie.com/fonts/le-monde-livre-classic-family/
-* Maax http://www.205.tf/
-* Maison Neue https://www.milieugrotesque.com/typefaces/maison_neue/
-* Matter https://displaay.net/typeface/matter/
-* Maud http://mediumextrabold.com/
-* Media 77 http://www.optimo.ch/typefaces_Media77.html
-* Messina https://luzi-type.ch/messina.html
-* Moderate https://tightype.com/typefaces/moderat
-* Modern Era https://omsetype.co/modernera/
-* Motiva Sans https://plau.co/shop/fontes/motiva-sans/
-* Muoto https://www.205.tf/look/muoto/
-* Nein https://extraset.ch/typefaces/nein/
-* Neue Haas Unica https://www.myfonts.com/fonts/linotype/neue-haas-unica/
-* Neurial Grotesk https://www.indiantypefoundry.com/fonts/neurial-grotesk
-* Neutral https://www.typotheque.com/fonts/neutral
-* New Rail Alphabet https://www.a2-type.co.uk/new-rail-alphabet
-* Next https://optimo.ch/typefaces/next
-* Nitti Grotesk https://www.boldmonday.com/typefaces/nitti-grotesk/
-* Nitti https://www.boldmonday.com/typefaces/nitti/
-* Nocturno Display https://www.typotheque.com/fonts/nocturno_display
-* North http://mediumextrabold.com/
-* Nouvelle Grotesk http://www.nouvelle-grotesk.com/
-* November https://www.typotheque.com/fonts/november
-* Nurom https://www.myfonts.com/fonts/northernblock/nurom/
-* Odisseia https://plau.co/shop/fontes/odisseia/
-* Parade-One http://www.lift-type.fr/
-* Parisine https://typofonderie.com/fonts/parisine-family/
-* Pecita https://usemodify.com/fonts/pecita/
-* Petit Serif http://www.205.tf/
-* Plaak http://www.205.tf/
-* Plain http://www.optimo.ch/typefaces_Plain.html
-* Plakat http://www.fontseek.info/tags/fonts
-* Practice http://www.optimo.ch/typefaces_Practice.html
-* Prince http://betwentyfive.com/typefaces/prince/
-* Prophet http://www.abcdinamo.com/specimen/with?font=prophet
-* Px Grotesk http://www.optimo.ch/typefaces_Px-Grotesk.html
-* RT Dromo http://www.rt-dromo.com/
-* Reckless Neue https://displaay.net/typeface/reckless-collection/reckless-neue/
-* Regular http://www.binnenland.ch/font/show/Regular/B/72/t/Z3Jvdw
-* Relevant http://www.binnenland.ch/font/show/Relevant/book/72/t/Z3Jvdw
-* Replica https://lineto.com/
-* Rework https://socio-type.com/demo/rework-display
-* Rosart https://camelot-typefaces.com/rosart
-* Rules https://blazetype.eu/typefaces/rules
-* Say what you feel https://fontsinuse.com/typefaces/137240/say-what-you-feel
-* Simplon https://www.swisstypefaces.com/fonts/simplon/
-* Stanley http://www.optimo.ch/typefaces_Stanley.html
-* Stockmar http://www.205.tf/
-* Strator https://www.productiontype.com/family/stratos
-* Suisse https://www.swisstypefaces.com/fonts/suisse/
-* Sul Sans http://r-typography.com/11_sul-sans/
-* Surt https://adeletypefoundry.eu/typecatalogue/surt
-* Syne https://usemodify.com/fonts/syne/
-* T-Star TW http://www.binnenland.ch/font/show/T-Star-TW/medium/72/t/Z3Jvdw
-* T-Star http://www.binnenland.ch/font/show/T-Star/medium/72/t/Z3Jvdw
-* Theinhardt http://www.optimo.ch/typefaces_Theinhardt.html
-* Thesaurus https://www.typotheque.com/fonts/thesaurus
-* Touche https://www.indiantypefoundry.com/fonts/touche
-* U8 https://www.fatype.com/typefaces/u8
-* Volkart https://www.indiantypefoundry.com/fonts/volkart
-* Weissenhof Grotesk https://www.indiantypefoundry.com/fonts/weissenhof-grotesk
-* William Text https://www.typotheque.com/fonts/william_text
+* Akkurat https://lineto.com/ #sans #grotesque
+* Alena http://www.abclitera.ch/alena/ #serif
+* Alpha Headline https://lineto.com/ #sans #grotesque #display
+* Anisette family https://typofonderie.com/fonts/anisette-family/ #serif #didone #display
+* Area BL http://www.binnenland.ch/font/show/Areal-BL/medium/72/t/Z3Jvdw #sans #geometric
+* Arno https://www.myfonts.com/fonts/adobe/arno/ #serif #oldstyle #humanist #text
+* Appeltje https://lucas-nolte.de/en/appeltje/ #blackletter #display
+* Approach https://emtype.net/fonts/approach #sans #grotesque
+* Ashbury http://www.myfonts.com/fonts/hoftype/ashbury/ #slab #display
+* Atelier http://mediumextrabold.com/ #sans
+* Audree https://www.typotheque.com/fonts/audree #serif #text
+* Averta https://www.myfonts.com/pack/594229 #sans #geometric
+* Bara Display https://www.typotheque.com/fonts/bara_display #serif #display
+* Barbour http://www.regularbolditalic.com/fonts/barbour #slab
+* Basier http://atipofoundry.com/fonts/basier #sans #grotesque
+* Beausite https://www.fatype.com/typefaces/beausite #sans
+* Blender http://www.binnenland.ch/font/show/Blender/medium/72/t/Z3Jvdw #sans #mono #techno
+* Bobo https://www.indiantypefoundry.com/fonts/bobo #serif #display
+* Buenosaires https://luzi-type.ch/buenosaires.html #serif
+* Cadiz https://luzi-type.ch/cadiz.html #serif
+* Camphor https://www.fontshop.com/families/camphor #sans #humanist
+* Centra https://sharptype.co/typefaces/centra/centra-no1/ #sans #geometric
+* Caravel https://www.indiantypefoundry.com/fonts/caravel #serif
+* Cerebri Sans https://hanken.co/product/cerebri/ #sans #geometric
+* Circular https://lineto.com/ #sans #geometric
+* Copy http://www.fontseek.info/tags/fonts #serif #text
+* Dada Grotesk http://www.optimo.ch/typefaces_Dada-Grotesk.html #sans #grotesque #display
+* Didot Elder http://www.optimo.ch/typefaces_Didot-Elder.html #serif #didone #display
+* Duplex http://mediumextrabold.com/ #sans #display
+* Edie http://mediumextrabold.com/ #sans #display
+* Euclip https://www.swisstypefaces.com/fonts/euclid/ #sans #geometric
+* Executive http://www.optimo.ch/typefaces_Executive.html #serif #text
+* Everett http://weltkern.com/shop/detail-typeface/everett #sans #grotesque
+* Favorit http://www.abcdinamo.com/specimen/with?font=favorit #sans #grotesque
+* Flatex http://www.degarism.com/Flatex #sans #display
+* Fold https://www.colophon-foundry.org/typefaces/fold-grotesque #sans #grotesque
+* Francis Gradient https://www.typotheque.com/fonts/francis_gradient #serif #display #variable
+* Galleri http://mediumextrabold.com/ #serif #display
+* Geist Mono https://github.com/vercel/geist-font #mono
+* Genath http://www.optimo.ch/typefaces_Genath.html #serif #text
+* Geneo family https://typofonderie.com/fonts/geneo-family/ #sans
+* Gerstner Programm https://forgotten-shapes.com/gerstner-programm #sans #geometric
+* GT America https://www.grillitype.com/typefaces/gt-america #sans #grotesque
+* GT Cinetype https://www.grillitype.com/typefaces/gt-cinetype #mono
+* GT Haptik https://www.grillitype.com/typeface/gt-haptik #sans #geometric
+* GT Pressura https://www.grillitype.com/typefaces/gt-pressura #sans #grotesque
+* GT Sectra https://www.grillitype.com/typefaces/gt-sectra #serif #display
+* GT Walsheim https://www.grillitype.com/typefaces/gt-walsheim #sans #geometric
+* Guillon https://feedtype.ca/en/typefaces/guillon/ #serif #display
+* Haffer Collection https://displaay.net/typeface/haffer-collection/ #sans #grotesque
+* Helvetius http://www.205.tf/ #serif
+* Hellix https://displaay.net/typeface/hellix/ #sans #geometric
+* HK Grotesk https://fontlibrary.org/en/font/hk-grotesk #sans #grotesque
+* Humanist 777 https://www.myfonts.com/fonts/bitstream/humanist-777/ #sans #humanist
+* Inkwell http://mediumextrabold.com/ #serif #text
+* Infra https://www.fontshop.com/families/ff-infra #sans #humanist
+* Input https://input.fontbureau.com/ #mono
+* Jagger https://f37foundry.com/fonts/f37-jagger #sans #display
+* Kaffi https://ecal-typefaces.ch/ #sans #display
+* Karelia https://monokrom.no/fonts/karelia #serif #text
+* Kern https://typefaces.pizza/shop/fonts/kern #sans
+* Koper https://luzi-type.ch/koper.html #sans
+* Lausanne https://nizarkazan.myshopify.com/products/pre-release-lausanne-family #sans #grotesque
+* Le Monde Journal https://typofonderie.com/fonts/le-monde-journal-family/ #serif #text
+* Le Monde Livre https://typofonderie.com/fonts/le-monde-livre-classic-family/ #serif #transitional #text
+* Maax http://www.205.tf/ #sans #grotesque
+* Maison Neue https://www.milieugrotesque.com/typefaces/maison_neue/ #sans #grotesque
+* Matter https://displaay.net/typeface/matter/ #sans #geometric
+* Maud http://mediumextrabold.com/ #sans #display
+* Media 77 http://www.optimo.ch/typefaces_Media77.html #sans #grotesque #display
+* Messina https://luzi-type.ch/messina.html #serif #text
+* Moderate https://tightype.com/typefaces/moderat #sans #grotesque
+* Modern Era https://omsetype.co/modernera/ #sans #geometric
+* Motiva Sans https://plau.co/shop/fontes/motiva-sans/ #sans #grotesque
+* Muoto https://www.205.tf/look/muoto/ #sans #geometric
+* Nein https://extraset.ch/typefaces/nein/ #sans #display
+* Neue Haas Unica https://www.myfonts.com/fonts/linotype/neue-haas-unica/ #sans #grotesque
+* Neurial Grotesk https://www.indiantypefoundry.com/fonts/neurial-grotesk #sans #grotesque
+* Neutral https://www.typotheque.com/fonts/neutral #sans #grotesque
+* New Rail Alphabet https://www.a2-type.co.uk/new-rail-alphabet #sans #geometric
+* Next https://optimo.ch/typefaces/next #sans
+* Nitti Grotesk https://www.boldmonday.com/typefaces/nitti-grotesk/ #sans #grotesque #mono-ish
+* Nitti https://www.boldmonday.com/typefaces/nitti/ #mono
+* Nocturno Display https://www.typotheque.com/fonts/nocturno_display #serif #slab #display
+* North http://mediumextrabold.com/ #sans #display
+* Nouvelle Grotesk http://www.nouvelle-grotesk.com/ #sans #grotesque
+* November https://www.typotheque.com/fonts/november #serif #text
+* Nurom https://www.myfonts.com/fonts/northernblock/nurom/ #sans #geometric
+* Odisseia https://plau.co/shop/fontes/odisseia/ #serif #display
+* Parade-One http://www.lift-type.fr/ #sans #display
+* Parisine https://typofonderie.com/fonts/parisine-family/ #sans #humanist
+* Pecita https://usemodify.com/fonts/pecita/ #script
+* Petit Serif http://www.205.tf/ #serif #text
+* Plaak http://www.205.tf/ #sans #display
+* Plain http://www.optimo.ch/typefaces_Plain.html #sans #grotesque #text
+* Plakat http://www.fontseek.info/tags/fonts #sans #display
+* Practice http://www.optimo.ch/typefaces_Practice.html #serif
+* Prince http://betwentyfive.com/typefaces/prince/ #serif #display
+* Prophet http://www.abcdinamo.com/specimen/with?font=prophet #serif #display
+* Px Grotesk http://www.optimo.ch/typefaces_Px-Grotesk.html #sans #grotesque
+* RT Dromo http://www.rt-dromo.com/ #sans #grotesque
+* Reckless Neue https://displaay.net/typeface/reckless-collection/reckless-neue/ #serif #display
+* Regular http://www.binnenland.ch/font/show/Regular/B/72/t/Z3Jvdw #sans #grotesque
+* Relevant http://www.binnenland.ch/font/show/Relevant/book/72/t/Z3Jvdw #sans
+* Replica https://lineto.com/ #sans #grotesque
+* Rework https://socio-type.com/demo/rework-display #serif #display
+* Rosart https://camelot-typefaces.com/rosart #serif #display
+* Rules https://blazetype.eu/typefaces/rules #sans #display
+* Say what you feel https://fontsinuse.com/typefaces/137240/say-what-you-feel #display
+* Simplon https://www.swisstypefaces.com/fonts/simplon/ #serif #didone
+* Stanley http://www.optimo.ch/typefaces_Stanley.html #slab
+* Stockmar http://www.205.tf/ #serif #display
+* Strator https://www.productiontype.com/family/stratos #sans #grotesque
+* Suisse https://www.swisstypefaces.com/fonts/suisse/ #sans #grotesque
+* Sul Sans http://r-typography.com/11_sul-sans/ #sans #humanist
+* Surt https://adeletypefoundry.eu/typecatalogue/surt #sans
+* Syne https://usemodify.com/fonts/syne/ #sans #display
+* T-Star TW http://www.binnenland.ch/font/show/T-Star-TW/medium/72/t/Z3Jvdw #sans
+* T-Star http://www.binnenland.ch/font/show/T-Star/medium/72/t/Z3Jvdw #sans
+* Theinhardt http://www.optimo.ch/typefaces_Theinhardt.html #sans #grotesque
+* Thesaurus https://www.typotheque.com/fonts/thesaurus #serif #text
+* Touche https://www.indiantypefoundry.com/fonts/touche #serif #display
+* U8 https://www.fatype.com/typefaces/u8 #sans #geometric
+* Volkart https://www.indiantypefoundry.com/fonts/volkart #serif #display
+* Weissenhof Grotesk https://www.indiantypefoundry.com/fonts/weissenhof-grotesk #sans #grotesque
+* William Text https://www.typotheque.com/fonts/william_text #serif #text
